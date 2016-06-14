@@ -23,6 +23,8 @@ Then to run the tests:
 
 ### Run with Grunt
 
+Because BackstopJS is Gulp based this config needs a step more to run smoothly on Grunt. Before every Grunt serve you'll need to run `grunt backstop:setup_tests` once.
+
 `grunt backstop:update_tests`
 
 Then to run the tests:
