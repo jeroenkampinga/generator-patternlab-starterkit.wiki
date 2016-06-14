@@ -1,5 +1,3 @@
-# Setting up the Automatic CSS Regression Testing
-
 If you have chosen to include BackstopJS in your scaffolding you can follow these instructions to help you configure your testing workflow.
 
 Follow the below instructions to set up the BackstopJS tests and update the `backstop.json` file as needed. Be sure you have `PhantomJS` and `CasperJS` installed locally. Open the folder in your command line, and install the needed dependencies:
