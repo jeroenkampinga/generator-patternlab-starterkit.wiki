@@ -30,9 +30,19 @@ When the installation is finished continue with the BackstopJS configuration:
 
 Run this after any change to the backstop.json file to update the references:
 
+### Run with gulp
+
 `gulp update-tests`
 
 Then to run the tests:
 
 `gulp run-tests`
+
+### Run with Grunt
+
+`grunt backstop:update_tests`
+
+Then to run the tests:
+
+`grunt backstop:run_tests`
 
