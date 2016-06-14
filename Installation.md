@@ -17,14 +17,14 @@ Please make sure your system meets the prerequisites
 
 # Setting up the Automatic CSS Regression Testing
 
-Follow the below instructions to set up the BackstopJS tests and update the `backstop.json` file as needed. Open the folder in your command line, and install the needed dependencies:
+Follow the below instructions to set up the BackstopJS tests and update the `backstop.json` file as needed. Be sure you have `PhantomJS` and `CasperJS` installed locally. Open the folder in your command line, and install the needed dependencies:
 
 * `sudo npm install -g phantomjs`
 * `sudo npm install -g casperjs`
 
-When the installation is finished continue with the backstop configuration:
+When the installation is finished continue with the BackstopJS configuration:
 
-* Navigate to `/bower_components/backstopjs`
+* Navigate in your scaffolded project to `/source_folder/bower_components/backstopjs`
 * In this folder run the command `npm install` to install all needed files.
 * cd ../../
 
