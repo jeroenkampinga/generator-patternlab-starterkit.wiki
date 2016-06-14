@@ -26,7 +26,7 @@ When the installation is finished continue with the BackstopJS configuration:
 
 * Navigate in your scaffolded project to `/source_folder/bower_components/backstopjs`
 * In this folder run the command `npm install` to install all needed files.
-* cd ../../
+* cd ../../../
 
 Run this after any change to the backstop.json file to update the references:
 
