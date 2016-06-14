@@ -10,8 +10,29 @@ Note: Mac users need to run above commands with sudo.
 
 Please make sure your system meets the prerequisites
 
-Run `npm update -g generator-patternlab-starterkit`
-From the terminal, navigate to your site's directory.
-Type `yo patternlab-starterkit`, answer a few questions about your project, and wait.
-Bask in the glory of your fully scaffolded patternlab installation.
+* Run `npm update -g generator-patternlab-starterkit`
+* From the terminal, navigate to your site's directory.
+* Type `yo patternlab-starterkit`, answer a few questions about your project, and wait.
+* Bask in the glory of your fully scaffolded patternlab installation.
+
+# Setting up the Automatic CSS Regression Testing
+
+Follow the below instructions to set up the BackstopJS tests and update the `backstop.json` file as needed. Open the folder in your command line, and install the needed dependencies:
+
+* `sudo npm install -g phantomjs`
+* `sudo npm install -g casperjs`
+
+When the installation is finished continue with the backstop configuration:
+
+* Navigate to `/bower_components/backstopjs`
+* In this folder run the command `npm install` to install all needed files.
+* cd ../../
+
+Run this after any change to the backstop.json file to update the references:
+
+`gulp update-tests`
+
+Then to run the tests:
+
+`gulp run-tests`
 
