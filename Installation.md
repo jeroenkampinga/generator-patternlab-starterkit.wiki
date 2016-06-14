@@ -32,11 +32,11 @@ Run this after any change to the backstop.json file to update the references:
 
 ### Run with gulp
 
-`gulp update-tests`
+`gulp update_tests`
 
 Then to run the tests:
 
-`gulp run-tests`
+`gulp run_tests`
 
 ### Run with Grunt
 
